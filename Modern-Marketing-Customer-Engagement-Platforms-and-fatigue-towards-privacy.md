@@ -30,6 +30,28 @@ Benefits of customer engaged marketing, according to HBS paper on **[economics o
 * The value of consumer attention is rising. Marketers need to manage consumer attention better. 
 * The cost of acquiring consumer attention has increased dramatically (seven- to nine-fold) in the past two decades.
 * Marketers can tailor their advertising strategies to the attention contingently available to them.
-* When marketers stop asking "What do I want to achieve from the advertisement?" and begin asking "What can my consumers achieve if they share the advertisement?"
-The above reasons have increased the marketing acquisition costs have risen over 900%. Brands responded to these diminishing returns? Often by throwing more money at advertising and promotions in an effort to gain additional customers. This isn't efficient or sustainable...
+* When marketers stop asking "What do I want to achieve from the advertisement?" and begin asking "What can my consumers achieve if they share the advertisement?". This is only possible after understanding customer behavior.
+
+
+# What is needed to build good Customer Engagement Platforms?
+Technology evolution since 1990's help marketers, customer success advocates, sales business units  within an organization, help build powerful ways of managing your customer and maintaining a relationship with the customer.Understanding customer journeys through customer management platforms rarely yields linear engagement across your platforms, communication channels and touch points. With the evolution of technology, the cost for consumer to switch brand loyalty is so low that the customer can switch from loyal to inactive and vice versa within in short span of time. To stay ahead of the curve, keep the brand loyalty as an example, we need to switch to customer engagement by paying our attention to consumer interests, behavior, communication style as well as tenets of humanity so that customer feels organizations take a geniune interest.
+
+Traditionally CRM is a system of record: it tracks customer information and contact history, manages the sales pipeline, and enables detailed analysis of sales performance and customer data. This is great for analyzing sales, managing budgets, campaigns etc and help us identify success or failure of marketing efforts. This is no longer sufficient for engaging with your customer. Building productive long term relationships with your customers needs the following types of data within your organization:
+1. Real time data customer data that fuels understanding of customer behavior
+2. Customer Information
+3. Customer History 
+4. Customer Contacts and history
+5. Social knowledge 
+
+From a cultural standpoint, organizations need to evolve and adopt the following:
+1. Teams who can work together to make engagement happen
+2. Technology that allows organizations to orchestrate customer engagement using the above data without impedence
+3. Automated organizational processes to react to customer behavior changes 
+4. Empowering each and every one with these tools and data to build better relations with their customers
+
+
+
+
+   
+
 
