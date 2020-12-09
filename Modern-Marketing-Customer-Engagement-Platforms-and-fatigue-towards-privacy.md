@@ -1,0 +1,5 @@
+# Overview
+`"Humans are complicated arent they? They fear about certainity but blithe about uncertainity" (Quote edited to make sense in the context)`.
+Consumers want a highly personalized, omnichannel, authentic, engaging experience — delivered in real time but if we go ask people to share personal information to help with their needs they often dont want to share data. In a study conducted by PWC, **[Consumer trust in tech]**(https://www.pwc.com/us/en/services/consulting/library/consumer-intelligence-series/trusted-tech.html) more than 70% suggested that benefits of sharing their data outweigh the risks. In my research, most companies often look at privacy as a Compliance Regulation or Terms of Agreement or Matter of security, though the impact of privacy is far more reaching, essentially the **"Trust from customers"**. Companies can deliver the personalized experience by proactively looking at privacy as supporting tool rather than a fatigue. The result will not only provide **"Trust"** inturn make compliance _cost effective_ as well as provide access to more refined data.
+
+# What is a Modern Customer Engagement/Marketing?
