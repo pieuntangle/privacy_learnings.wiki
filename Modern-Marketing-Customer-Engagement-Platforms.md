@@ -44,10 +44,23 @@ Traditionally CRM is a system of record: it tracks customer information and cont
 5. Social knowledge 
 
 From a cultural standpoint, organizations need to evolve and adopt the following:
-1. Teams who can work together to make engagement happen
+1. Teams who can work together to make cross platform engagements happen
 2. Technology that allows organizations to orchestrate customer engagement using the above data without impedence
 3. Automated organizational processes to react to customer behavior changes 
 4. Empowering each and every one with these tools and data to build better relations with their customers
+
+Customer success/engagement is all about how organizations use the data,technology, teamwork and process for their customer lifecycle management. A well oiled machine armed with data, technology can focus and function on engaging their customers with much more precision and efficiency.
+
+## Epiphany?
+There is a lot of emphasis on technology, data and we usually find many solutions that describe the exact problem to solve. So how come customer engagement platform is a pie in the sky? What are the road blocks to evolve from customer management to customer engagement?
+As an individual who is worked in many organizations to build these customer engagements, the one common theme that I found is the lack of cultural understanding of what it takes to build a customer engagement platform.
+### Problem 1: Definition of privacy
+In the organizations, I was part of, the definition of "Privacy" was loosely defined across the organization. This lead to a confusion, delay and frustration among the engineers who were building customer engagement platforms. "Privacy" is mostly perceived as "GDPR Compliance" or Security. "Privacy" from legal committee means protect the consumers in every form of shape. It is unfortunate that this has happened and will continue to no one's fault as the easiest way to enforce privacy is GDPR/CCPA/Nevada state laws by the legal compliance standard. GDPR/CCPA has become the defacto standard for defining privacy. I have interviewed a lot of people in the last few months, the results corroborate my above statements. 
+### Solution:
+"Privacy"  
+
+ 
+
 
 
 
