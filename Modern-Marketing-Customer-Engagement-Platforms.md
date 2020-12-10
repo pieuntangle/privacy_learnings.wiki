@@ -57,7 +57,17 @@ As an individual who is worked in many organizations to build these customer eng
 ### Problem 1: Definition of privacy
 In the organizations, I was part of, the definition of "Privacy" was loosely defined across the organization. This lead to a confusion, delay and frustration among the engineers who were building customer engagement platforms. "Privacy" is mostly perceived as "GDPR Compliance" or Security. "Privacy" from legal committee means protect the consumers in every form of shape. It is unfortunate that this has happened and will continue to no one's fault as the easiest way to enforce privacy is GDPR/CCPA/Nevada state laws by the legal compliance standard. GDPR/CCPA has become the defacto standard for defining privacy. I have interviewed a lot of people in the last few months, the results corroborate my above statements. 
 ### Solution:
-"Privacy"  
+"Privacy": Broadly speaking, privacy is the right to be let alone, or freedom from interference or intrusion. Information privacy is the right to have some control over how your personal information is collected and used. 
+"Data Privacy": We define privacy is focused on usage and governance of personal data such that we are able to protect identity as being indistinguishable for the purposes of analysis as well as reveal almost no information from relationships in the data.
+
+This standardization of "privacy definition" is key to a successful marketing platforms as this has lead to dysfunction, confusion and even discouraging around teams morale. 
+### Problem 2: Machine learning for Customer Engagement is marathon and not a sprint
+At my previous job, the company announced a new product powered by machine learning that took 3 years in the making and finally ready to deliver to customers. This made me think Machine learning applications are a marathon and not a sprint. Often, most machine learning products or services take significant time, money and effort to be successful, but most engineers would like to be successful and accurate on day one. This conflict bleeds into a lot of hacks, missteps and oversight by product of small wins adding up to major wins in long term. For ex:
+Engineer wants to predict that the user will buy your product with 100% confidence, for which they want all historical data. Unfortunately, it is both time consuming as well as expensive, when you don't know if the user wants you to influence his decision. There should be a cultural understanding like what Facebook has done "iterate quickly". This is hard for machine learning engineers research vs production is a hard line to draw the boundaries.
+### Solution:
+Leadership in the organization, should set the goals of the product towards Minimum Lovable product (MLP), that lends a happy balance between research and production offering to customers. The emphasis on MLP is important for each and everyone to understand, to care as this can help teams iterate over the viability of product, customer relationship as well as Aim Small Miss Small mentality.    
+
+
 
  
 
