@@ -24,7 +24,7 @@ Security focuses more on protecting data from malicious attacks and the exploita
 ## A deeper look at privacy?
 Data privacy is not new and has been around for quite some time however, the definition has been changed over time. As it stands in today’s world, the following visualization gives a view into various techniques used for data privacy.
 
-
+![Visualization of Anonymization techniques](https://github.com/pieuntangle/privacy_learnings/blob/main/FPF_Visual-Guide-to-Practical-Data-DeID.png)
 
 
 Most of us are doing the right things for protecting by removing explicit identifiers and anonymizing the users actions. 
